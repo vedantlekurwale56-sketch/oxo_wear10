@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OXO WEAR | Luxury Urban Streetwear — Define Your Own Style</title>
+  <meta name="description" content="OXO WEAR is a modern streetwear clothing studio crafting cable-knit half-zips, open-weave knit polos, and waffle-knit henleys. Streetwear is not just fashion. It's an attitude." />
+  <meta property="og:title" content="OXO WEAR | Luxury Urban Streetwear" />
+  <meta property="og:description" content="Wear your attitude. Explore OXO WEAR cable-knit half-zips, open-weave polos, and studio essentials." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- 1. FULL-SCREEN HERO SECTION -->
+    <section class="hero" aria-label="Hero Campaign">
+      <div class="hero-bg">
+        <img src="assets/images/oxo-hero-editorial.jpg" alt="OXO WEAR Streetwear Knitwear Collection" />
+      </div>
+      <div class="hero-scrim"></div>
+      <div class="container hero-content">
+        <div>
+          <div class="hero-tag">
+            <span class="dot"></span>
+            <span>OXO WEAR // STUDIO ARCHIVE</span>
+          </div>
+          <h1 class="hero-headline">
+            DEFINE YOUR<br />
+            <span class="accent-word">OWN</span> STYLE.
+          </h1>
+          <p class="hero-subtitle">
+            Streetwear is not just fashion. It's an attitude.
+          </p>
+          <div class="hero-ctas">
+            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+            <a href="#collections" class="btn btn-outline">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="hero-meta-card">
+          <div class="hero-meta-row"><span>STUDIO</span><span>OXO WEAR</span></div>
+          <div class="hero-meta-row"><span>SPECIALTY</span><span>KNIT &amp; TEXTURE</span></div>
+          <div class="hero-meta-row"><span>ETHOS</span><span>WEAR YOUR ATTITUDE</span></div>
+          <div class="hero-meta-row"><span>ENQUIRY</span><span style="color:var(--accent-red);">STUDIO &amp; WHATSAPP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE TICKER -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">OXO WEAR STUDIO ARCHIVE</span>
+        <span class="marquee-item">CABLE-KNIT HALF-ZIP PULLOVERS</span>
+        <span class="marquee-item">OPEN-WEAVE CROCHET KNIT POLOS</span>
+        <span class="marquee-item">THERMAL WAFFLE-KNIT HENLEYS</span>
+        <span class="marquee-item">GOOD THINGS TAKE TIME</span>
+        <span class="marquee-item">OXO WEAR STUDIO ARCHIVE</span>
+        <span class="marquee-item">CABLE-KNIT HALF-ZIP PULLOVERS</span>
+        <span class="marquee-item">OPEN-WEAVE CROCHET KNIT POLOS</span>
+        <span class="marquee-item">THERMAL WAFFLE-KNIT HENLEYS</span>
+        <span class="marquee-item">GOOD THINGS TAKE TIME</span>
+      </div>
+    </div>
+
+    <!-- 2. FEATURED COLLECTIONS -->
+    <section class="section-pad" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Curated Capsules</span>
+            <h2 class="section-title">Featured Collections</h2>
+          </div>
+          <a href="shop.html" class="section-link">View Full Catalogue &rarr;</a>
+        </div>
+        <div class="collections-grid" id="collectionsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. TRENDING PRODUCTS -->
+    <section class="section-pad" style="background-color:var(--bg-secondary);border-block:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Most Requested</span>
+            <h2 class="section-title">Trending Pieces</h2>
+          </div>
+          <a href="shop.html?sort=popular" class="section-link">Explore All Trending &rarr;</a>
+        </div>
+        <div class="product-grid" id="trendingGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. NEW ARRIVALS -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Fresh On The Rack</span>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <a href="shop.html?sort=newest" class="section-link">Explore Latest Drops &rarr;</a>
+        </div>
+        <div class="product-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. BRAND STORY -->
+    <section class="section-pad" style="padding-top:0;">
+      <div class="container">
+        <div class="story-split reveal">
+          <div class="story-media">
+            <img src="assets/images/oxo-atelier-banner.jpg" alt="OXO WEAR Studio Knitwear Rack" loading="lazy" />
+            <div class="story-stamp">OXO WEAR // GOOD THINGS TAKE TIME</div>
+          </div>
+          <div class="story-copy">
+            <span class="eyebrow eyebrow--accent">The Manifesto</span>
+            <h2>Crafted For Streetwear Attitude.</h2>
+            <p>
+              OXO WEAR was built around tactile texture and effortless posture: vertical cable-knit half-zips,
+              breathable open-weave polos, and thermal waffle henleys finished in earthy neutrals and sharp monochromes.
+            </p>
+            <p>
+              Every garment on our studio rack is curated in small runs with a simple philosophy — good things take time,
+              and a good fit makes a better mood.
+            </p>
+            <div class="story-stats">
+              <div>
+                <div class="stat-val">09<span style="color:var(--accent-red);font-size:1rem;">+</span></div>
+                <div class="stat-lbl">Signature Cuts</div>
+              </div>
+              <div>
+                <div class="stat-val">100<span style="color:var(--accent-red);font-size:1rem;">%</span></div>
+                <div class="stat-lbl">Studio Curated</div>
+              </div>
+              <div>
+                <div class="stat-val">XS–XXL</div>
+                <div class="stat-lbl">Full Size Run</div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-outline">Read Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INSTAGRAM GALLERY -->
+    <section class="section-pad" style="background-color:var(--bg-secondary);border-top:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Community &amp; Lookbook</span>
+            <h2 class="section-title">@OXO.WEAR</h2>
+          </div>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="section-link">Follow On Instagram &rarr;</a>
+        </div>
+        <div class="ig-grid" id="instagramGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CUSTOMER REVIEWS -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Verified Clients</span>
+            <h2 class="section-title">Studio Reviews</h2>
+          </div>
+          <span style="font-family:var(--font-mono);font-size:0.76rem;color:var(--text-secondary);">4.9 / 5.0 AVERAGE RATING</span>
+        </div>
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. NEWSLETTER -->
+    <section class="section-pad" style="padding-top:0;">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Private Access</span>
+            <h2 class="section-title" style="font-size:clamp(1.7rem,3vw,2.6rem);">Join The OXO Drop List</h2>
+            <p style="color:var(--text-secondary);margin-top:0.75rem;">
+              Receive early updates on fresh studio drops, restocks, and new OXO WEAR colourways.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email Address</label>
+            <input type="email" id="newsletterEmail" class="form-control" placeholder="ENTER YOUR EMAIL" required />
+            <button type="submit" class="btn btn-accent">Join Drop List</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lookbook Modal -->
+  <div class="modal-backdrop" id="lookbookModal" role="dialog" aria-modal="true" aria-label="View Piece">
+    <div class="modal-box lookbook-modal-box">
+      <img id="lbModalImg" src="" alt="Lookbook preview" style="width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--border-subtle);" />
+      <div>
+        <span class="eyebrow eyebrow--accent">Featured In @OXO.WEAR</span>
+        <h3 id="lbModalProduct" style="font-family:var(--font-display);font-size:1.5rem;margin-block:0.85rem;"></h3>
+        <p id="lbModalCaption" style="color:var(--text-secondary);font-size:0.92rem;margin-bottom:1.5rem;"></p>
+        <div style="display:flex;flex-direction:column;gap:0.75rem;">
+          <a id="lbModalLink" href="shop.html" class="btn btn-primary btn-full">View This Piece</a>
+          <button type="button" id="closeLookbookModal" class="btn btn-ghost btn-full">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

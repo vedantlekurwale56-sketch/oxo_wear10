@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Request | OXO WEAR</title>
+  <meta name="description" content="Submit your OXO WEAR garment order request with shipping details and instant confirmation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--accent">Studio Dispatch</span>
+        <h1>Order Request</h1>
+        <p>Complete your contact and delivery details and our OXO WEAR studio team will confirm availability and dispatch.</p>
+      </div>
+    </section>
+
+    <!-- Main Checkout / Order Request Form -->
+    <section class="container checkout-grid" id="checkoutMainView">
+      <form id="checkoutForm" class="checkout-panel" novalidate>
+        <div>
+          <span class="eyebrow eyebrow--accent">01 // Client Contact</span>
+          <div class="form-grid-2" style="margin-top:1rem;">
+            <div class="form-group">
+              <label for="customerName" class="form-label">Full Name *</label>
+              <input type="text" id="customerName" class="form-control" placeholder="Your full name" required />
+              <span class="form-error" id="customerNameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="customerEmail" class="form-label">Email Address *</label>
+              <input type="email" id="customerEmail" class="form-control" placeholder="you@example.com" required />
+              <span class="form-error" id="customerEmailError"></span>
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:0.75rem;">
+            <label for="customerPhone" class="form-label">Phone / WhatsApp Number *</label>
+            <input type="tel" id="customerPhone" class="form-control" placeholder="+91 98765 43210" required />
+            <span class="form-error" id="customerPhoneError"></span>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid var(--border-subtle);padding-top:1.5rem;">
+          <span class="eyebrow eyebrow--accent">02 // Delivery Destination</span>
+          <div class="form-group" style="margin-top:1rem;">
+            <label for="shippingAddress" class="form-label">Street Address *</label>
+            <input type="text" id="shippingAddress" class="form-control" placeholder="Street address & apartment" required />
+            <span class="form-error" id="shippingAddressError"></span>
+          </div>
+          <div class="form-grid-2" style="margin-top:0.75rem;">
+            <div class="form-group">
+              <label for="city" class="form-label">City *</label>
+              <input type="text" id="city" class="form-control" placeholder="Mumbai" required />
+              <span class="form-error" id="cityError"></span>
+            </div>
+            <div class="form-group">
+              <label for="postalCode" class="form-label">Postal Code *</label>
+              <input type="text" id="postalCode" class="form-control" placeholder="400001" required />
+              <span class="form-error" id="postalCodeError"></span>
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:0.75rem;">
+            <label for="country" class="form-label">Country *</label>
+            <input type="text" id="country" class="form-control" value="India" required />
+            <span class="form-error" id="countryError"></span>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid var(--border-subtle);padding-top:1.5rem;">
+          <span class="eyebrow eyebrow--accent">03 // Dispatch Preference</span>
+          <div class="radio-card-grid" style="margin-top:1rem;">
+            <div class="radio-card active" data-shipping="standard">
+              <div>
+                <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;">STANDARD COURIER</div>
+                <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:0.25rem;">3–5 Business Days Dispatch</div>
+              </div>
+            </div>
+            <div class="radio-card" data-shipping="express">
+              <div>
+                <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;">STUDIO PICKUP / EXPRESS</div>
+                <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:0.25rem;">Priority Studio Handling</div>
+              </div>
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:1rem;">
+            <label for="orderNotes" class="form-label">Sizing / Fit Notes (Optional)</label>
+            <textarea id="orderNotes" class="form-control" rows="3" placeholder="Any fit notes or preferred contact time..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" id="placeOrderBtn" class="btn btn-primary btn-full" style="margin-top:0.5rem;">
+          Submit Order Request
+        </button>
+      </form>
+
+      <aside class="summary-card">
+        <h2 style="font-family:var(--font-display);font-size:1.25rem;text-transform:uppercase;">Bag Summary</h2>
+        <div id="checkoutSummaryMount" style="display:flex;flex-direction:column;gap:0.9rem;"></div>
+      </aside>
+    </section>
+
+    <!-- Order Confirmation Screen -->
+    <section class="container" id="orderConfirmationView" style="display:none;padding-block:4.5rem 6rem;">
+      <div style="max-width:680px;margin-inline:auto;background:var(--bg-secondary);border:1px solid var(--border-strong);padding:3rem;text-align:center;">
+        <span class="eyebrow eyebrow--accent" style="justify-content:center;">Request Confirmed</span>
+        <h2 style="font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;margin-block:1rem;">
+          THANK YOU FOR CHOOSING OXO WEAR.
+        </h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;">
+          Your garment request has been logged by our studio team for <strong id="confCustomerEmail" style="color:var(--text-primary);"></strong>.
+        </p>
+
+        <div style="background:var(--bg-primary);border:1px solid var(--border-subtle);padding:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;text-align:left;margin-bottom:2rem;">
+          <div>
+            <div style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);text-transform:uppercase;">Request Reference</div>
+            <div id="confOrderNumber" style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;color:var(--accent-red);margin-top:0.25rem;"></div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);text-transform:uppercase;">Selected Garments</div>
+            <div id="confTotalPieces" style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;margin-top:0.25rem;"></div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;">
+          <a href="shop.html" class="btn btn-primary">Continue Exploring</a>
+          <a id="confWhatsAppBtn" href="#" target="_blank" rel="noopener" class="btn btn-outline">Confirm via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

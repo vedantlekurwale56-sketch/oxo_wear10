@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Studio | OXO WEAR</title>
+  <meta name="description" content="Connect with OXO WEAR via WhatsApp, Instagram, Email, or visit our streetwear clothing studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--accent">Client Concierge</span>
+        <h1>Contact OXO WEAR</h1>
+        <p>Reach out directly for sizing consultations, garment availability, studio visits, and order enquiries.</p>
+      </div>
+    </section>
+
+    <section class="container contact-grid">
+      <!-- Direct Channels & Studio Location -->
+      <div class="contact-channels">
+        <div class="channel-card reveal">
+          <div>
+            <span class="eyebrow eyebrow--accent">Instant Messaging</span>
+            <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-top:0.35rem;">WhatsApp Concierge</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-top:0.25rem;">Direct sizing help &amp; garment order enquiries.</p>
+          </div>
+          <a id="contactWhatsAppDirect" href="#" target="_blank" rel="noopener" class="btn btn-accent btn-sm">Chat Now</a>
+        </div>
+
+        <div class="channel-card reveal">
+          <div>
+            <span class="eyebrow">Social Archive</span>
+            <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-top:0.35rem;">Instagram @oxo.wear</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-top:0.25rem;">Fresh rack drops, styling &amp; studio updates.</p>
+          </div>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Open Profile</a>
+        </div>
+
+        <div class="channel-card reveal">
+          <div>
+            <span class="eyebrow">Direct Mail</span>
+            <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-top:0.35rem;">concierge@oxowear.com</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-top:0.25rem;">Styling pulls, collaborations &amp; client support.</p>
+          </div>
+          <a href="mailto:concierge@oxowear.com" class="btn btn-ghost btn-sm">Send Email</a>
+        </div>
+
+        <div class="studio-location-card reveal">
+          <span class="eyebrow eyebrow--accent">Flagship Studio</span>
+          <h3 style="font-family:var(--font-display);font-size:1.5rem;text-transform:uppercase;margin-block:0.55rem;">
+            OXO WEAR Clothing Studio
+          </h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;">
+            Tuesday – Sunday: 11:00 AM – 8:00 PM<br />
+            Walk-in Rack Browsing &amp; Private Appointments
+          </p>
+          <div style="margin-top:1.25rem;border:1px solid var(--border-subtle);overflow:hidden;position:relative;aspect-ratio:16/9;">
+            <img src="assets/images/oxo-atelier-banner.jpg" alt="OXO WEAR Studio Collection Rack" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.85);" />
+            <div style="position:absolute;bottom:1rem;left:1rem;right:1rem;display:flex;justify-content:space-between;align-items:center;background:rgba(9,9,11,0.88);padding:0.75rem 1rem;border:1px solid var(--border-medium);">
+              <span style="font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.14em;">OXO WEAR // STUDIO RACK</span>
+              <a href="shop.html" style="font-family:var(--font-mono);font-size:0.7rem;color:var(--accent-red);text-decoration:underline;text-transform:uppercase;">Browse Collection &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Validated Contact Form -->
+      <div class="checkout-panel reveal">
+        <div>
+          <span class="eyebrow eyebrow--accent">Studio Dispatch</span>
+          <h2 style="font-family:var(--font-display);font-size:1.9rem;text-transform:uppercase;margin-top:0.5rem;">
+            Send An Enquiry
+          </h2>
+        </div>
+
+        <div id="contactSuccessState" style="display:none;padding:1.15rem;border:1px solid var(--success);background:rgba(34,197,94,0.08);font-family:var(--font-mono);font-size:0.78rem;color:var(--success);">
+          RECEIVED — Our OXO WEAR team has logged your enquiry and will respond shortly.
+        </div>
+
+        <form id="contactForm" style="display:flex;flex-direction:column;gap:1.1rem;" novalidate>
+          <div class="form-group">
+            <label for="contactName" class="form-label">Full Name *</label>
+            <input type="text" id="contactName" class="form-control" placeholder="Your name" required />
+            <span class="form-error" id="contactNameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail" class="form-label">Email Address *</label>
+            <input type="email" id="contactEmail" class="form-control" placeholder="you@domain.com" required />
+            <span class="form-error" id="contactEmailError"></span>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="contactSubject" class="form-label">Enquiry Type</label>
+              <select id="contactSubject" class="form-control">
+                <option value="Garment Availability">Garment Availability</option>
+                <option value="Sizing & Fit">Sizing &amp; Fit Advice</option>
+                <option value="Order Request">Order Request Status</option>
+                <option value="Private Studio">Studio Visit Appointment</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactOrderRef" class="form-label">Request Reference (Optional)</label>
+              <input type="text" id="contactOrderRef" class="form-control" placeholder="OXO-2026-XXXXXX" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage" class="form-label">Message *</label>
+            <textarea id="contactMessage" class="form-control" rows="5" placeholder="Tell us which OXO WEAR piece you are looking for..." required></textarea>
+            <span class="form-error" id="contactMessageError"></span>
+          </div>
+
+          <button type="submit" id="contactSubmitBtn" class="btn btn-primary btn-full">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* ==========================================================================
+   OXO WEAR — Design System Tokens
+   Matte Black / Charcoal / Crisp White & Grey / Minimal Crimson Accent
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-primary: #09090b;
+  --bg-secondary: #111114;
+  --bg-elevated: #18181c;
+  --bg-surface: #1f1f24;
+  --bg-glass: rgba(11, 11, 14, 0.84);
+
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-inverse: #09090b;
+
+  --accent-red: #d9232e;
+  --accent-red-hover: #ef2b37;
+  --accent-red-soft: rgba(217, 35, 46, 0.14);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Typography */
+  --font-display: 'Syne', 'Oswald', 'Arial Black', sans-serif;
+  --font-sans: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  /* Layout */
+  --container-max: 1400px;
+  --nav-height: 76px;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-editorial);
+  --transition-med: 380ms var(--ease-editorial);
+  --transition-slow: 650ms var(--ease-editorial);
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-header: 60;
+  --z-overlay: 80;
+  --z-drawer: 90;
+  --z-modal: 100;
+  --z-toast: 120;
+}
